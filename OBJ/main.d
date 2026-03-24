@@ -32,3 +32,8 @@
 ..\obj\main.o: ..\HARDWARE\LCD\lcd.h
 ..\obj\main.o: E:\MDK5\ARM\ARMCC\Bin\..\include\stdlib.h
 ..\obj\main.o: ..\USER\gui.h
+..\obj\main.o: ..\USER\app.h
+..\obj\main.o: ..\USER\soft_rtc.h
+..\obj\main.o: ..\USER\flash_store.h
+..\obj\main.o: ..\USER\ui.h
+..\obj\main.o: ..\HARDWARE\KEY\key.h
